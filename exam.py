@@ -1,5 +1,5 @@
 class Fighter:
-    def init(self, name, health, attack, defense):
+    def_init_(self, name, health, attack, defense):
         self.name = name
         self.health = health
         self.attack = attack
@@ -34,7 +34,7 @@ class Fighter:
         print(f"Alive: {self.alive}")
 
 class BattleArena:
-    def init(self):
+    def_init_(self):
         self.fighters = ()
 
     def add_fighter(self, fighter):
@@ -72,19 +72,21 @@ class BattleArena:
         else:
             print("No winner. All fighters have fallen.")
 
-    Assel = Fighter("Assel", 50, 15, 5)
-    Arnur = Fighter("Arnur", 45, 18, 6)
-    Asylai1 = Fighter("Asylai1", 40, 20, 3)
+if_name_ = "main"
+
+    knight = Fighter("Knight", 50, 15, 5)
+    orc = Fighter("Orc", 45, 18, 6)
+    mage = Fighter("Mage", 40, 20, 3)
     
 arena = BattleArena()
 
    
-arena.add_fighter(Assel)
-arena.add_fighter(Arnur)
-arena.add_fighter(Asylai1)
+arena.add_fighter(Knight)
+arena.add_fighter(Orc)
+arena.add_fighter(Mage)
 
 arena.start_battle()
 
-
 arena.show_winner()
+
 
